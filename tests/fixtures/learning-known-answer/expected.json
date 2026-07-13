@@ -1,0 +1,8 @@
+{
+  "topic": "event pipeline stages",
+  "must_appear": ["validate", "enrich", "sink", "normalize"],
+  "must_not_appear": ["runtime verified"],
+  "read_status": {"README.md": "read", "src/pipeline.py": "read"},
+  "evidence_ids": ["source-readme", "source-pipeline"],
+  "thresholds": {"minimum_examples": 1}
+}

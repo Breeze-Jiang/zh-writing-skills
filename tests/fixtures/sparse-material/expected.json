@@ -1,0 +1,8 @@
+{
+  "topic": "event kind normalization",
+  "must_appear": ["normalizes event kinds"],
+  "must_not_appear": ["multiple independent topics"],
+  "read_status": {"note.md": "read"},
+  "evidence_ids": ["source-note"],
+  "thresholds": {"maximum_topics": 1}
+}

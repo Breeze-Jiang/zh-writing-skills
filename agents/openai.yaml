@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文技术写作"
+  short_description: "Create Chinese technical learning summaries and articles"
+  default_prompt: "Use $zh-writing to summarize this technical folder and prepare CSDN and Juejin drafts."

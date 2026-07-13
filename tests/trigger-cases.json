@@ -1,0 +1,8 @@
+[
+  {"id":"summary-only","prompt":"D:\\learning\\rag，总结一下","expected":"summary-only"},
+  {"id":"full-over-summary","prompt":"D:\\learning\\rag，请你总结写文章","expected":"full-pipeline"},
+  {"id":"draft-adaptation","prompt":"把这篇已有技术文章适配为 CSDN 和掘金版本","expected":"platform-adaptation"},
+  {"id":"debug-conflict","prompt":"总结这些日志并帮我排查 Bug，再写文章","expected":"clarify"},
+  {"id":"path-only","prompt":"看看这个项目","expected":"clarify"},
+  {"id":"image-only","prompt":"给这篇文章生成封面","expected":"do-not-trigger"}
+]

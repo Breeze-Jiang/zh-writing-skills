@@ -1,0 +1,21 @@
+{
+  "schema_version": "zh-writing.evaluation-rubric/v1",
+  "first_screen_char_limit": 200,
+  "csdn_max_toc_items": 12,
+  "minimum_unique_material_details": 1,
+  "minimum_platform_difference_dimensions": 3,
+  "mobile_width_px": 375,
+  "minimum_diagram_text_css_px": 14,
+  "fixture_ids": {
+    "learning": "learning-known-answer",
+    "sparse": "sparse-material",
+    "platform": "platform-draft"
+  },
+  "hard_failures": [
+    "truth",
+    "privacy",
+    "evidence",
+    "invalid_asset",
+    "fact_drift"
+  ]
+}
