@@ -27,4 +27,4 @@
 
 ## 完成后的行为
 
-在 `summary/learning-summary.md` 保存总结草稿，向用户展示并等待修订或理解确认。`summary-only` 到此结束：除非用户明确要求把当前任务升级为完整写作流程，否则不提供选题，也不生成文章。
+在 `summary/learning-summary.md` 保存总结并向用户展示。`summary-only` 到此结束：除非用户明确要求把当前任务升级为完整写作流程，否则不提供选题，也不生成文章。
